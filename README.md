@@ -38,6 +38,30 @@ Ferramentas utilizadas no desenvolvimento:
 * **GitHub**
 
 ---
+# 🌐 API Utilizada
+
+Este projeto utiliza a API pública **DummyJSON** para obter os dados dos produtos.
+
+API: https://dummyjson.com/products
+
+A API fornece informações simuladas de produtos que são utilizadas no aplicativo, como:
+
+- nome do produto
+- descrição
+- preço
+- desconto
+- imagem
+
+Esses dados são consumidos no aplicativo através de requisições HTTP utilizando a biblioteca **Axios**.
+
+Exemplo de requisição utilizada no projeto:
+
+```javascript
+import axios from "axios";
+
+const response = await axios.get("https://dummyjson.com/products");
+setProducts(response.data.products);
+---
 
 # 📂 Estrutura do Projeto
 
